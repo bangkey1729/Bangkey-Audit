@@ -1,0 +1,8 @@
+{
+  "name": "BANGKEY AUDIT",
+  "description": "Studio pemisah batang audio (stem separation), penyuntingan presisi per batang, audit kelayakan mastering distributor, dan penerbitan sertifikat resmi Powered by Bangkey Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
